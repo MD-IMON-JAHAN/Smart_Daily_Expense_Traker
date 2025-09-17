@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "714879391666",
+    "project_id": "dailyexpensetracker-59643",
+    "storage_bucket": "dailyexpensetracker-59643.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:714879391666:android:0296685e29563ebbe236ab",
+        "android_client_info": {
+          "package_name": "com.example.dailyexpensetracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAhYKc7E4IltqsSc0Ntpu1FbiQ1p2gigEk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
